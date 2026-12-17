@@ -1,6 +1,6 @@
 # Ros-based-vehicle-detection-from-ros-bag
 AAE4011 assignment1 question 3 
-> Student Name:Lam Tsz Shun | Student ID: 25019837D | Date: 15/3/2026
+> Student Name:Lam Tsz Shun | Date: 15/3/2026
 
 ---
 
